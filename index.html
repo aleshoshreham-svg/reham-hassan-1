@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loving Homes</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+
+<body>
+
+
+<header class="site-header">
+  <div class="header-text">
+    <h1>Loving Homes 🐶</h1>
+    <p>فندق كلاب فاخر ومريح في عمّان</p>
+  </div>
+  <div class="header-logo">
+    <img src="imge/Loving Homes.png" alt="شعار الموقع">
+  </div>
+</header>
+
+
+<nav>
+    <button onclick="showSection('home')">الرئيسية</button>
+    <button onclick="showSection('about')">من نحن</button>
+    <button onclick="showSection('rooms')">الغرف</button>
+    <button onclick="showSection('services')">الخدمات</button>
+    <button onclick="showSection('pricing')">الأسعار</button>
+    <button onclick="showSection('booking')">الحجز</button>
+    <button onclick="showSection('gallery')">الصور</button>
+    <button onclick="showSection('contact')">تواصل</button>
+    <button onclick="showSection('login')">تسجيل دخول</button>
+    <button onclick="showSection('packages')">الحزم</button>
+    <button onclick="showSection('rating')">التقيم </button> 
+    <button onclick="changeFontSize('increase')">+ </button>
+<button onclick="changeFontSize('decrease')">-</button>
+<button onclick="toggleLanguage()">🌐</button>
+</nav>
+
+
+<div id="home" class="section active">
+    <h2>مرحباً بكم 💜</h2>
+    <p>نحن نوفر بيئة آمنة وممتعة لكلبك أثناء سفرك مع رعاية كاملة.</p>
+    <button class="action" onclick="showSection('booking')">احجز الآن</button>
+   
+    <div class="grid">
+
+
+        <div class="card">
+            <img src="imge/dog11.jpg">
+            <h3>قسم الاستقبال </h3>
+        </div>
+
+
+        <div class="card">
+            <img src="imge/dog12.jpg">
+           <h3>قسم العيادةالطبية لل كلاب  </h3>
+        </div>
+
+
+        <div class="card">
+            <img src="imge/dog13.jpg">
+            <h3>قسم العناية </h3>
+
+
+        </div>
+       
+        <div class="card">
+            <img src="imge/dog14.jpg">
+            <h3>الحديقة</h3>
+
+
+        </div>
+    </div>
+</div>
+</div>
+
+
+<div id="about" class="section">
+    <h2>من نحن</h2>
+    <p>Happy Paws هو فندق متخصص برعاية الكلاب، نوفر إقامة مريحة وخدمات متكاملة تحت إشراف فريق محترف.</p>
+    <img src="imge/dog.jpg">
+</div>
+
+
+<div id="rooms" class="section">
+    <h2>الغرف المتوفرة 🏠</h2>
+
+
+    <div class="grid">
+
+
+        <div class="card">
+            <img src="imge/gf.jpg">
+            <h3>غرفة عادية</h3>
+            <p>غرفة مريحة مع سرير خاص وتهوية ممتازة.</p>
+            <p><strong>السعر: 15 دينار يومياً</strong></p>
+        </div>
+
+
+        <div class="card">
+            <img src="imge/gr.jpg">
+            <h3>غرفة فاخرة</h3>
+            <p>مساحة أكبر + ألعاب + متابعة خاصة.</p>
+            <p><strong>السعر: 25 دينار يومياً</strong></p>
+        </div>
+
+
+        <div class="card">
+            <img src="imge/rdog.jpg">
+            <h3>جناح VIP</h3>
+            <p>غرفة خاصة جداً + كاميرا مراقبة + عناية شخصية.</p>
+            <p><strong>السعر: 35 دينار يومياً</strong></p>
+        </div>
+       
+        <div class="card">
+            <img src="imge/dog2.jpg">
+            <h3>غرفة مزودة</h3>
+            <p>غرفة مزودة بتدفئة وتبريد تحت الارضية </p>
+            <p><strong>السعر : 60 دينار يومياً</strong></p>
+        </div>
+    </div>
+</div>
+
+
+<div id="services" class="section">
+    <h2>خدماتنا</h2>
+    <div class="card">🛁 استحمام وتنظيف كامل</div>
+    <div class="card">🎾 منطقة لعب آمنة</div>
+    <div class="card">🐕 تدريب سلوكي</div>
+    <div class="card">🍖 تغذية صحية خاصة</div>
+    <div class="card">🪒💈صالة حلاقة </div>
+</div>
+
+
+<div id="pricing" class="section">
+    <h2>الأسعار</h2>
+    <div class="card">إقامة يوم: 15 دينار</div>
+    <div class="card">إقامة أسبوع: 90 دينار</div>
+    <div class="card">باقة VIP: 35 دينار يومياً</div>
+</div>
+
+
+<div id="booking" class="section">
+    <h2>احجز الآن</h2>
+    <input type="text" placeholder="اسم المالك">
+    <input type="text" placeholder="اسم الكلب">
+    <input type="date">
+    <input type="date">
+    <textarea placeholder="ملاحظات"></textarea>
+    <button class="action" onclick="bookNow()">إرسال الحجز</button>
+</div>
+<div id="gallery" class="section">
+    <h2>صور وفيديوهات الفندق 📸🎥</h2>
+    <div class="gallery-grid">
+        <div class="media-card"><img src="imge/dog3.jpg" alt="صورة"></div>
+        <div class="media-card"><img src="imge/dog4.jpg" alt="صورة"></div>
+        <div class="media-card"><img src="imge/dog5.jpg" alt="صورة"></div>
+        <div class="media-card"><img src="imge/dog6.jpg" alt="صورة"></div>
+        <div class="media-card"><img src="imge/dog7.jpg" alt="صورة"></div>
+        <div class="media-card"><img src="imge/dog8.jpg" alt="صورة"></div>
+        <div class="media-card"><img src="imge/dog9.jpg" alt="صورة"></div>
+        <div class="media-card"><img src="imge/dog10.jpg" alt="صورة"></div>
+    
+        <div class="media-card">
+            <video controls>
+                <source src="video/PinDown.io_@shopcoryUSA_1772720711.mp4" type="video/mp4">
+            </video>
+        </div>
+        
+        <div class="media-card">
+            <video controls>
+                <source src="video/PinDown.io_@cutebosties_1772718783.mp4" type="video/mp4">
+                
+        <div class="media-card">
+            <video controls>
+                <source src="video/PinDown.io_@sonamisacian_1772718582.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="media-card">
+            <video controls>
+                <source src="video/PinDown.io_@Harrypatil15_1772720910.mp4" type="video/mp4">
+            </video>
+        </div>
+
+            </video>
+        </div>
+
+    </div>
+</div>
+
+
+<div id="contact" class="section">
+    <h2>تواصل معنا</h2>
+    <p>📞 0790000000</p>
+    <p>📧 info@happypaws.com</p>
+    <textarea placeholder="اكتب رسالتك"></textarea>
+    <button class="action">إرسال</button>
+</div>
+
+
+<div id="login" class="section">
+    <h2>تسجيل الدخول</h2>
+    <input type="email" id="email" placeholder="البريد الإلكتروني">
+    <input type="password" id="password" placeholder="كلمة المرور">
+    <button class="action" onclick="login()">تسجيل الدخول</button>
+</div>
+<div id="packages" class="section">
+   
+    <h2>الحزم المقدمة</h2>
+
+
+    <div class="packages-container">
+
+
+        <div class="box featured">
+            <h3>المميزة</h3>
+            <p>المشي 4 مرات يومياً</p>
+            <p>ممارسة 4 أنشطة يومياً</p>
+            <p>مساحة عشب خاصة</p>
+            <p>تحديثات صور يومية</p>
+            <p>مكافآت</p>
+            <div class="price">60 دينار / كل يومين</div>
+        </div>
+
+
+        <div class="box">
+            <h3>الكلاسيكية</h3>
+            <p>المشي 3 مرات يومياً</p>
+            <p>ممارسة أنشطة يومياً</p>
+            <p>حظيرة لعب داخلية</p>
+            <p>منطقة استرخاء</p>
+            <p>جلسة حلاقة وتنظيف</p>
+            <div class="price">35 دينار</div>
+        </div>
+
+
+        <div class="box">
+            <h3>اليوم</h3>
+            <p>المشي مرتين يومياً</p>
+            <p>منطقة لعب خارجية</p>
+            <p>مسار الرشاقة</p>
+            <p>حفر حفرة في الرمل</p>
+            <div class="price">15 دينار / يومياً</div>
+        </div>
+
+
+    </div>
+
+
+</div>
+
+<div class="section" id="rating">
+  <div class="card">
+    <h2>تقييم الموقع</h2>
+    <p>قيم تجربتك في موقع فندق الكلاب</p>
+
+    <select id="rate">
+      <option value="1">⭐</option>
+      <option value="2">⭐⭐</option>
+      <option value="3">⭐⭐⭐</option>
+      <option value="4">⭐⭐⭐⭐</option>
+      <option value="5">⭐⭐⭐⭐⭐</option>
+    </select>
+
+    <br><br>
+    <button class="action" onclick="sendRate()">ارسال التقييم</button>
+
+    <audio id="clapSound">
+      <source src="https://orangefreesounds.com/wp-content/uploads/2022/03/Crowd-clapping-sound-effect.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+</div>
+<script>
+function showSection(id, btn) {
+ 
+  const sections = document.querySelectorAll('.package-section');
+  sections.forEach(section => section.style.display = 'none');
+
+
+ 
+  const buttons = document.querySelectorAll('.buttons button');
+  buttons.forEach(b => b.style.backgroundColor = '');
+  buttons.forEach(b => b.style.color = '');
+
+
+ 
+  const target = document.getElementById(id);
+  if(target) target.style.display = 'block';
+
+
+ 
+  btn.style.backgroundColor = '#3498db';
+  btn.style.color = 'white';
+}
+
+
+
+
+document.addEventListener("DOMContentLoaded", function() {
+  const firstButton = document.querySelector('.buttons button');
+  if(firstButton) firstButton.click();
+});
+</script>
+
+
+<script src="script.js"></script>
+</body>
+</html>
